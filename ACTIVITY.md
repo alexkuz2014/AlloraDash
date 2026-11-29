@@ -9,12 +9,12 @@
 | Metric | Observation |
 |---|---|
 | Monitoring started (UTC) | 2026-10-30T07:45:00.000Z |
-| Latest sample (UTC) | 2026-11-29T16:00:02.244Z |
-| Sample age when published | 4 minutes |
+| Latest sample (UTC) | 2026-11-29T19:05:02.741Z |
+| Sample age when published | 2 minutes |
 | Bot container running at latest sample | Yes |
 | API health response at latest sample | Passed |
 | Current bot container started (UTC) | 2026-11-29T10:03:14.601Z |
-| Recorded checks | 8740 |
+| Recorded checks | 8777 |
 | Bot container checks passing | 99.99% |
 | API checks passing | 99.99% |
 | Both checks passing | 99.99% |
