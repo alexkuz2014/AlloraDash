@@ -10,7 +10,7 @@
 |---|---|
 | Monitoring started (UTC) | 2026-10-30T07:45:00.000Z |
 | Latest sample (UTC) | 2026-11-29T11:35:02.185Z |
-| Sample age when published | 2 minutes |
+| Sample age when published | 3 minutes |
 | Bot container running at latest sample | Yes |
 | API health response at latest sample | Passed |
 | Current bot container started (UTC) | 2026-11-29T10:03:14.601Z |
