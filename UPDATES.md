@@ -2,7 +2,7 @@
 
 [← Allora Dashboard](README.md)
 
-Last successful deployment update: **2026-12-15T10:49:28.780Z**.
+Last successful deployment update: **2026-12-15T17:10:33.614Z**.
 
 The deployment publisher completed its startup checks. This does not certify every external integration or guarantee uptime.
 
