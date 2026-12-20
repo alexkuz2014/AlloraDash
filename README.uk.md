@@ -1,134 +1,54 @@
+<p align="center"><img src="assets/overview.svg" alt="Allora — панель керування спільнотою" width="960"></p>
+
 # Allora Dashboard
 
-**[Русский](README.md) · [English](README.ru.md#english) · Українська**
+**[English](README.md) · [Русский](README.ru.md) · Українська**
 
-## Щоденні справи RP-сім’ї
+Allora поєднує Discord-бота, вебпанель і допоміжні сервіси для керування спільнотою. Учасники й адміністратори отримують різні інструменти відповідно до своїх прав.
 
-**Зібрати людей. Розглянути заявки й скарги. Звірити бали.** Allora — Discord-бот і вебпанель для RP-сімей, які грають у Majestic RP. Сім’я організовує роботу в Discord, а в Allora бачить, що вже відбулося і що ще чекає на рішення.
+Це публічний опис продукту. Вихідний код застосунку й робочі налаштування зберігаються приватно. Тут немає готового бота, пакета для самостійного розгортання чи виконуваної вебпанелі.
 
-**[Як отримати доступ](FAQ.md#як-отримати-доступ)** · [П’ять звичних завдань](#пять-звичних-завдань) · [Каталог можливостей](#каталог-можливостей) · [FAQ](FAQ.md#українська)
+## Можливості
 
-![Схема, не знімок екрана: Allora допомагає зібрати людей, розглянути заявки, опрацювати скарги й звірити бали.](assets/overview.svg)
+| Розділ | Призначення |
+|---|---|
+| Огляд спільноти | Активність та основні інструменти в одній панелі. |
+| Учасники | Профілі, відомості про учасників і записи активності. |
+| Модерація | Попередження, відпрацювання та процеси перевірки. |
+| Заявки й контракти | Налаштування форм подання та розгляду. |
+| Активність і нагороди | Бали, досягнення, завдання та реферали. |
+| Економіка | Магазин, покупки, кейси й інвентар. |
+| Події | Звіти, участь і процеси нарахування нагород. |
+| Розклад | Таймери, нагадування та заплановані публікації. |
+| Музика | Пошук і керування відтворенням у голосових каналах. |
+| ШІ-помічник | Допомога учасникам і дозволені інструменти адміністрування. |
+| Telegram | Підтримувані оновлення Telegram у процесах спільноти. |
+| Адміністрування | Налаштування функцій, ролей та інтеграцій. |
+| Сервіс для багатьох серверів | Окремі налаштування спільнот, доступ за підпискою та консоль власника платформи. |
 
-## П’ять звичних завдань
+Доступність залежить від налаштувань спільноти, прав і зовнішніх сервісів. Перелік описує можливості проєкту, а не гарантує ввімкнення всіх функцій у кожній спільноті.
 
-### Зібрати людей
+## Інтерфейс
 
-Замість того, щоб кликати всіх по одному, надішліть швидкий виклик у Discord або відкрийте запис. **Запис ще не підтверджує присутність:** хто відгукнувся і хто справді прийшов, перевіряють окремо.
+- Окремі представлення учасника й адміністратора.
+- Світла й темна теми, адаптація до комп’ютерів і телефонів.
+- Форми, списки та стани операцій для повсякденних завдань.
+- Постійна робота над доступністю, адаптивністю та надійністю інтерфейсу.
 
-<details>
-<summary>Один приклад: сповіщення про напад чи оборону</summary>
+Зображення вгорі — схематична ілюстрація, а не знімок діючої спільноти. Реальних даних учасників у ньому немає.
 
-Якщо налаштовано зв’язок і права та ввімкнено автоматичне створення набору й гілки, з підтримуваного сповіщення в Discord може з’явитися картка з часом зі сповіщення та квадратом. Від картки відкривається гілка. Учасники відмічаються, а штаб бачить список тих, хто записався.
+## Архітектура
 
-Штаб розподіляє тих, хто записався, на основний склад і запас. У ручному наборі можна налаштувати основні й додаткові місця та резерв. Це не означає, що автоматична картка створить два окремі списки. Allora не зчитує капти безпосередньо з гри й не визначає результати.
+Приватна реалізація використовує TypeScript, React, Fastify, Discord.js, PostgreSQL, Redis та Docker. Інтерфейс, API, бот і фонові завдання мають окремі обов’язки. Докладніше: [огляд архітектури, EN](ARCHITECTURE.md).
 
-</details>
+## Оновлення й доступ
 
-### Розглянути заявку
+Вітрина отримує підготовлені публічні матеріали, агреговані спостереження за сервісом і позначку оновлення після розгортання. Код, приватна історія комітів, внутрішні плани, журнали й секрети сюди не копіюються. [Останні оновлення](UPDATES.md).
 
-Замість пошуку відповідей у приватних повідомленнях кандидат заповнює анкету, а відповідальний її розглядає. **Відповіді та рішення видно в картці.** Видача Discord-ролі залишається окремою дією.
+Пріоритети: зрозуміла навігація, мобільні екрани, доступність і надійність. Позначка оновлення не гарантує доступність усіх зовнішніх сервісів.
 
-### Розглянути скаргу чи попередження
+Запитання можна адресувати [автору проєкту](https://github.com/alexkuz2014). Не публікуйте токени й особисті дані. Умови ознайомлення: [FAQ, EN](FAQ.md).
 
-Замість того, щоб відновлювати історію за різними чатами, передайте скаргу на розгляд або відкрийте запис Allora. **Видно причину, статус і рішення.** Це не видає й не скасовує санкцію Majestic.
+## Активність і спостереження
 
-### Звірити бали
-
-Замість відновлення балансу за повідомленнями відкрийте розділ балів. **Учасник бачить баланс та історію доступних нарахувань.** Це бали спільноти, а не ігрова валюта.
-
-### Нагадати про справу
-
-Замість ще одного ручного сповіщення налаштуйте нагадування або сигнал для потрібної ролі. **У розкладі видно, коли й де має з’явитися сповіщення.**
-
-## Каталог можливостей
-
-Відкрийте потрібний розділ. Доступність інструментів залежить від налаштувань сім’ї, прав і підключених сервісів.
-
-<details>
-<summary>Get people together</summary>
-
-- **Quick calls.** Call people into the right Discord channel and show that it’s time to gather.
-- **Gatherings and events.** Open sign-ups, configure places and reserves for a manual sign-up, and check attendance separately.
-- **Telegram intake.** Set up supported alerts so an event card and its thread can appear in Discord.
-- **Notifications.** Check your dashboard feed for updates you’re allowed to see.
-- **Timers and reminders.** Set a reminder instead of relying on someone to remember.
-- **Server alarms.** Schedule an alert for a chosen Discord role.
-
-</details>
-
-<details>
-<summary>Bring members on board</summary>
-
-- **Membership applications.** Collect answers in a form and keep the decision with the application.
-- **Role buttons.** Offer eligible Discord roles on a panel members can use themselves.
-- **Member records.** Open a profile and the history you may see; sharing a portable profile requires the member’s consent.
-- **Staff tasks.** Record an assignment and reminder so the work doesn’t get buried in chat.
-- **Joins and departures.** Enable join and departure cards to see Discord membership changes.
-- **Birthdays and tenure.** Keep member dates and milestones separate from the event schedule.
-- **Referrals.** See who invited a member and account for any configured referral reward.
-
-</details>
-
-<details>
-<summary>Handle requests and reviews</summary>
-
-- **Warnings and reprimands.** Record the reason and status of an Allora warning without changing game sanctions.
-- **Warning workoffs.** Review a workoff submission separately and keep its decision on record.
-- **Warning appeals.** Appeal an internal warning and check the family’s decision.
-- **Member complaints.** Send a complaint for review rather than handling it in the general chat.
-- **Tickets.** Open a separate request so the discussion doesn’t get lost in the main feed.
-- **Server logs.** Review supported Discord events in the configured log.
-- **Action audit log.** Check who took a recorded action in Allora when you have access.
-- **AFK and absences.** Request time away and track the recorded period and status.
-
-</details>
-
-<details>
-<summary>Track activity and rewards</summary>
-
-- **Activity and statistics.** Review supported chat and voice activity; it does not establish attendance at a cap.
-- **Points and rewards.** Track community points and see award history; they are not game currency.
-- **Voice event bonus.** Account for eligible voice bonuses when they are configured for an event.
-- **Daily reward.** Check whether a daily reward is available under the community’s rules.
-- **Milestones.** See which milestones you’ve reached under the community’s rules.
-- **Quests.** Submit a completed task for review and keep the decision with that submission.
-- **Giveaways.** Set up a community giveaway and view the result.
-
-</details>
-
-<details>
-<summary>Keep stock and contracts in order</summary>
-
-- **Shop and inventory.** Make a community purchase and check its status or your inventory.
-- **Games and cases.** Open an available community case and check the resulting item in inventory.
-- **Warehouse and stock.** Keep community stock and transaction records; this is not in-game storage.
-- **Contracts.** Set up forms and review for community contracts; these are not Majestic game contracts.
-
-</details>
-
-<details>
-<summary>Agree and publish</summary>
-
-- **Publishing.** Prepare and schedule announcements instead of reposting them by hand.
-- **Polls.** Collect votes and see results without tallying chat messages.
-- **Workflows.** Set a supported action to run when its configured condition is met.
-- **Work reports.** Submit a work report through its own process, separate from member complaints.
-- **Diaries.** Keep diary entries and use reminders when configured.
-
-</details>
-
-<details>
-<summary>Work in Discord and on the web</summary>
-
-- **Home and personal area.** Open the dashboard for the tools and upcoming events you’re allowed to see.
-- **Private voice rooms.** Use the configured Discord entry point to open a separate voice room.
-- **Utility commands.** Look up supported basic information directly in Discord.
-- **AI assistance.** Find information or get a suggestion when AI is enabled; people make the decisions.
-- **Music.** Control supported playback in Discord voice channels.
-
-</details>
-
-[Як отримати доступ](FAQ.md#як-отримати-доступ) · [Архітектура, EN](ARCHITECTURE.md) · [Оновлення, EN](UPDATES.md) · [Активність і спостереження, EN](ACTIVITY.md)
-
-Allora — самостійний інструмент спільноти, а не офіційний сервіс Majestic RP. Тут є опис і схема продукту, але немає робочої вебпанелі, публічного демо або файлу бота.
+[Активність і спостереження](ACTIVITY.md)
