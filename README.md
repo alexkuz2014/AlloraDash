@@ -1,55 +1,61 @@
 # Allora Dashboard
 
-**English · [Русский](README.ru.md) · [Українська](README.uk.md)**
+**Русский · [English](README.ru.md#english) · [Українська](README.uk.md)**
 
-## From sign-up to wrap-up
+## От сбора до итога
 
-Allora brings a Discord bot and web dashboard together for communities that organize events, review attendance and manage day-to-day member workflows. Start the activity in Discord; review the outcome in the dashboard.
+**Allora — Discord-бот и веб-дашборд для RP-семей, которые играют в Majestic RP.** Командир собирает людей и ведёт резерв, модератор разбирает заявки и предупреждения, участник видит доступные ему события и баллы. Семья организует свою работу в Discord, не подменяя игровые инструменты Majestic.
 
-**[How to get access](FAQ.md#how-to-get-access)** · [Architecture overview](ARCHITECTURE.md)
+**[Как получить доступ](FAQ.md#как-получить-доступ)** · [Четыре ситуации](#четыре-ситуации-из-жизни-семьи) · [Каталог возможностей](#каталог-возможностей) · [FAQ](FAQ.md#русский)
 
-![Illustration of the Allora workflow: invite or take sign-ups, review attendance separately, then wrap up.](assets/overview.svg)
+![Работа семьи в Allora: вызов или запись, отдельная проверка явки и итог события.](assets/overview.svg)
 
-## An event from start to finish
+**Запись ещё не явка.** Быстрый вызов сообщает о сборе, запись показывает, кто планирует прийти, а явку проверяют отдельно.
 
-1. **Bring people together.** Send a quick call for an immediate gathering or open sign-ups with a reserve list for a planned event.
-2. **Review who took part.** A call or sign-up does not confirm attendance. Depending on the event setup, review voice activity or use the tablet workflow to help check attendance.
-3. **Close the loop.** Review the outcome and handle any event rewards separately from the original call or sign-up.
+## Четыре ситуации из жизни семьи
 
-## What each role can do
+### Капт уже в планах
 
-| Role | Typical work |
+Семья уже знает о капте, то есть семейном захвате территории в Majestic RP. Командир планирует **сбор семьи** и публикует его в Discord, ведёт запись и резерв. После события отдельно проверяет явку по принятому в семье порядку. Allora не считывает капты или результаты игры и не определяет, кто выиграл.
+
+### Нужны люди прямо сейчас
+
+Командир отправляет **быстрый вызов** в Discord: нужен сбор, а не анкета и не запись задним числом. Если важно понять, кто действительно пришёл, организатор отдельно запускает проверку явки. При нужных настройках могут помочь данные голосовой активности или проверка по снимку планшета.
+
+### В семью подали заявку
+
+Кандидат заполняет **анкету на вступление**, а ответственный её рассматривает. Одобрение заявки и выдача Discord-роли — отдельные действия, доступные по настройкам и правам сообщества. Это не запись или резерв на мероприятие и не обращение к администрации Majestic RP.
+
+### Нужно разобраться с варном
+
+Под «варном» в семье могут понимать разные вещи. Если речь о внутреннем выговоре, модератор открывает **запись в Allora**, проверяет причину и статус, рассматривает отработку, если семья использует такой порядок. При включённых апелляциях участник может обжаловать выговор у уполномоченного модератора. Игровое внутрисемейное предупреждение и санкция официальной администрации Majestic — другие записи. Решение в Allora не выдаёт и не снимает их в игре.
+
+## Четыре понятия, которые не стоит смешивать
+
+| Что | Где и для чего |
 | --- | --- |
-| Members | Find events, submit applications and check their own activity or points when those views are available. |
-| Organizers | Run events, review attendance and check event outcomes. |
-| Moderators | Handle warnings and workoff submissions; review applications when permitted. |
-| Community administrators | Configure modules and permissions, schedule reminders and manage tools such as the shop or quests. |
+| **«Группа» в Majestic RP** | Игровой инструмент, чтобы действовать вместе в игре. |
+| **Семейный штатный ранг** | Место участника в иерархии семьи и его игровые права. |
+| **Discord-роль** | Права и доступ к каналам на конкретном Discord-сервере. |
+| **Состав в Allora** | Рабочий список семьи для организации людей и событий вне игры. Он не меняет игровые ранги. |
 
-## Where it helps
+У Majestic RP уже есть «Группа», игровой календарь и собственные Telegram-уведомления, в том числе о семейном контроле территорий и налогах. Allora не заменяет эти функции и не подключается к игровому аккаунту. Планирование и напоминания в Allora относятся к тому, **как сама семья организует сбор и участие**.
 
-- **An RP family runs a gathering.** The organizer posts a call in Discord, checks who actually took part, and reviews eligible rewards. Confirming attendance is separate from signing up.
-- **A gaming community recruits staff.** Applicants use a form and staff review a queue. With role automation enabled and Discord permissions in place, an approved application can grant the configured role.
-- **A moderator receives an appeal.** The team can review the request and its context rather than treating a Discord reply as the whole decision record.
+## Каталог возможностей
 
-These are examples of supported workflows, not customer testimonials or measured results.
-
-## Explore the toolkit
-
-| Area | Examples |
+| Раздел | Что помогает сделать |
 | --- | --- |
-| People and staffing | Applications and review queues, member profiles, roster and contracts, diaries, referrals and HR tasks. |
-| Events and engagement | Quick calls, sign-ups and reserve lists, attendance reviews, voice meetings, polls, giveaways and activity statistics. |
-| Moderation and support | Warnings, workoffs, appeals, absence requests, tickets, reports and action logs. |
-| Points and rewards | Points history, daily rewards, quests, milestones, a configurable shop, inventory and cases. |
-| Content and automation | Scheduled posts, reminders, rule-based scenarios, role panels, private voice rooms and supported music playback. |
-| Multi-server administration | Module and permissions setup per community; a separate owner console for service access and subscriptions. |
+| **Сборы и мероприятия** | Быстрый вызов в Discord, планирование, уведомления, запись и резерв, раздельная проверка явки и подведение итогов. |
+| **Участники и составы** | Профили, составы и доступ к инструментам по правам; переносимый профиль, где он доступен, только по согласию участника. |
+| **Заявки и контракты** | Настроить формы, рассмотреть заявки на вступление и вести процессы по контрактам сообщества. Выдача Discord-ролей ведётся отдельно. |
+| **Модерация и поддержка** | Применять внутренние выговоры, рассматривать отработки и апелляции; вести тикеты, жалобы, заявки на отсутствие и журнал действий. Это не санкции администрации игры. |
+| **Активность и баллы** | Учитывать доступную активность и баллы, вести награды, достижения, задания и реферальные механики сообщества. |
+| **Магазин и инвентарь** | Управлять внутренним магазином, покупками, кейсами и инвентарём сообщества, если эти модули включены. |
+| **Расписание, роли и публикации** | Настраивать таймеры и напоминания, панель ролей, постинг по расписанию и сценарии по правилам сообщества. |
+| **Музыка, OCR, ИИ и Telegram** | Пользоваться доступными интеграциями: музыка в голосовых каналах, распознавание снимков планшета для сверки, помощь ИИ в поиске информации и приём поддерживаемых обновлений Telegram. |
 
-## Where integrations fit
+Доступность зависит от настроек семьи, прав и подключённых сервисов. **OCR и ИИ помогают с проверкой и поиском, но не принимают решение за человека.** Внутренние баллы и инвентарь сообщества не являются игровым имуществом или валютой Majestic RP.
 
-- **Telegram:** Supported updates can enter a configured community workflow. An imported update does not itself confirm attendance.
-- **OCR and AI:** OCR can help read supported tablet images for review. AI can help people find information when enabled. Neither replaces a person’s review or decision.
-- **Portable profile:** Where available, sharing a portable profile is the member’s choice and requires consent. Each Discord server retains its own settings and records.
+[Как получить доступ](FAQ.md#как-получить-доступ) · [Архитектура, EN](ARCHITECTURE.md) · [Обновления, EN](UPDATES.md) · [Активность и наблюдения, EN](ACTIVITY.md)
 
-Available tools depend on community settings, permissions and connected services. This repository is a product overview, not a downloadable bot, a live dashboard or a public demo. The illustration contains no real community data.
-
-[Project updates](UPDATES.md) · [Activity and observations](ACTIVITY.md)
+Allora — самостоятельный инструмент сообщества, не официальный сервис Majestic RP. Эта витрина показывает продукт и схему работы, а не действующий сервер, публичное демо или файл бота.
