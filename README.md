@@ -1,59 +1,55 @@
-<p align="center"><img src="assets/overview.svg" alt="Allora — community operations dashboard" width="960"></p>
+# Allora Dashboard
 
-<h1 align="center">Allora Dashboard</h1>
-<p align="center">A connected workspace for Discord community operations.</p>
-<p align="center"><strong>English</strong> · <a href="README.ru.md">Русский</a> · <a href="README.uk.md">Українська</a></p>
-<p align="center"><a href="#what-allora-brings-together">Capabilities</a> · <a href="ARCHITECTURE.md">Architecture</a> · <a href="UPDATES.md">Updates</a> · <a href="FAQ.md">FAQ</a></p>
+**English · [Русский](README.ru.md) · [Українська](README.uk.md)**
 
-## About the project
+## From sign-up to wrap-up
 
-Allora connects a Discord bot, a web dashboard and supporting services to help communities manage everyday activity. Members and administrators see different tools according to their roles and permissions.
+Allora brings a Discord bot and web dashboard together for communities that organize events, review attendance and manage day-to-day member workflows. Start the activity in Discord; review the outcome in the dashboard.
 
-This repository is a public product overview. The application source and operational configuration are maintained privately. There is no downloadable bot, self-hosting package or executable dashboard here.
+**[How to get access](FAQ.md#how-to-get-access)** · [Architecture overview](ARCHITECTURE.md)
 
-## What Allora brings together
+![Illustration of the Allora workflow: invite or take sign-ups, review attendance separately, then wrap up.](assets/overview.svg)
 
-| Area | Purpose |
-|---|---|
-| Community overview | Bring relevant activity and community tools into one dashboard. |
-| Members | Browse member information, profiles and activity records. |
-| Moderation | Manage warnings, review workoffs and follow moderation workflows. |
-| Applications and contracts | Configure submission forms and review processes. |
-| Activity and rewards | Track activity, points, milestones, quests and referrals. |
-| Community economy | Manage shop items, purchases, cases and inventory. |
-| Events | Organize event reports, participation and reward workflows. |
-| Scheduling | Configure timers, reminders and scheduled publications. |
-| Music | Search for music and control voice-channel playback through supported integrations. |
-| AI assistant | Help members find information and assist authorized operators with supported tools. |
-| Telegram integration | Connect supported Telegram updates to community workflows. |
-| Administration | Configure features, roles and integration settings. |
-| Multi-server service | Separate community settings and subscription access, with a platform-owner console. |
+## An event from start to finish
 
-Availability depends on community configuration, permissions and external services. This overview describes the project scope, not a promise that every feature is enabled for every community.
+1. **Bring people together.** Send a quick call for an immediate gathering or open sign-ups with a reserve list for a planned event.
+2. **Review who took part.** A call or sign-up does not confirm attendance. Depending on the event setup, review voice activity or use the tablet workflow to help check attendance.
+3. **Close the loop.** Review the outcome and handle any event rewards separately from the original call or sign-up.
 
-## Dashboard experience
+## What each role can do
 
-- Member and administrator views with access-aware navigation.
-- Light and dark themes, with layouts for desktop and mobile screens.
-- Forms, lists and status messages designed around common community tasks.
-- Ongoing work on accessibility, responsive layouts and reliable interactions.
+| Role | Typical work |
+| --- | --- |
+| Members | Find events, submit applications and check their own activity or points when those views are available. |
+| Organizers | Run events, review attendance and check event outcomes. |
+| Moderators | Handle warnings and workoff submissions; review applications when permitted. |
+| Community administrators | Configure modules and permissions, schedule reminders and manage tools such as the shop or quests. |
 
-The banner is a schematic illustration, not a screenshot of a live community. It contains no real member data.
+## Where it helps
 
-## Technology and architecture
+- **An RP family runs a gathering.** The organizer posts a call in Discord, checks who actually took part, and reviews eligible rewards. Confirming attendance is separate from signing up.
+- **A gaming community recruits staff.** Applicants use a form and staff review a queue. With role automation enabled and Discord permissions in place, an approved application can grant the configured role.
+- **A moderator receives an appeal.** The team can review the request and its context rather than treating a Discord reply as the whole decision record.
 
-The private implementation uses TypeScript, React, Fastify, Discord.js, PostgreSQL, Redis and Docker. The web interface, API, bot and background processing have separate responsibilities. Read the [architecture overview](ARCHITECTURE.md) for a high-level explanation.
+These are examples of supported workflows, not customer testimonials or measured results.
 
-## Project updates
+## Explore the toolkit
 
-This showcase receives curated public documents, aggregate service observations, and a deployment update marker. It does not mirror private commits, source files, internal plans, logs or credentials. See [updates](UPDATES.md).
+| Area | Examples |
+| --- | --- |
+| People and staffing | Applications and review queues, member profiles, roster and contracts, diaries, referrals and HR tasks. |
+| Events and engagement | Quick calls, sign-ups and reserve lists, attendance reviews, voice meetings, polls, giveaways and activity statistics. |
+| Moderation and support | Warnings, workoffs, appeals, absence requests, tickets, reports and action logs. |
+| Points and rewards | Points history, daily rewards, quests, milestones, a configurable shop, inventory and cases. |
+| Content and automation | Scheduled posts, reminders, rule-based scenarios, role panels, private voice rooms and supported music playback. |
+| Multi-server administration | Module and permissions setup per community; a separate owner console for service access and subscriptions. |
 
-Development priorities include clearer dashboard navigation, improved mobile layouts, accessibility and dependable operations. An update marker is not a guarantee of uptime or successful connectivity to every external service.
+## Where integrations fit
 
-## Questions and access
+- **Telegram:** Supported updates can enter a configured community workflow. An imported update does not itself confirm attendance.
+- **OCR and AI:** OCR can help read supported tablet images for review. AI can help people find information when enabled. Neither replaces a person’s review or decision.
+- **Portable profile:** Where available, sharing a portable profile is the member’s choice and requires consent. Each Discord server retains its own settings and records.
 
-For public questions, contact [the project owner](https://github.com/alexkuz2014). Do not submit tokens, personal records or private community data in public discussions. See the [FAQ](FAQ.md) for access and source-code questions.
+Available tools depend on community settings, permissions and connected services. This repository is a product overview, not a downloadable bot, a live dashboard or a public demo. The illustration contains no real community data.
 
-## Activity & observations
-
-[Activity & observations](ACTIVITY.md)
+[Project updates](UPDATES.md) · [Activity and observations](ACTIVITY.md)
