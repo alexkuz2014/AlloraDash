@@ -1,59 +1,134 @@
-<p align="center"><img src="assets/overview.svg" alt="Allora — community operations dashboard" width="960"></p>
+# Allora Dashboard
 
-<h1 align="center">Allora Dashboard</h1>
-<p align="center">A connected workspace for Discord community operations.</p>
-<p align="center"><strong>English</strong> · <a href="README.ru.md">Русский</a> · <a href="README.uk.md">Українська</a></p>
-<p align="center"><a href="#what-allora-brings-together">Capabilities</a> · <a href="ARCHITECTURE.md">Architecture</a> · <a href="UPDATES.md">Updates</a> · <a href="FAQ.md">FAQ</a></p>
+**Русский · [English](README.ru.md#english) · [Українська](README.uk.md)**
 
-## About the project
+## Повседневные дела RP-семьи
 
-Allora connects a Discord bot, a web dashboard and supporting services to help communities manage everyday activity. Members and administrators see different tools according to their roles and permissions.
+Allora помогает штабу RP-семьи в Majestic RP не делать одну и ту же работу руками. Бот собирает заявки и записи в Discord, а в дашборде видно, кто записался, что ещё ждёт решения и откуда взялись баллы.
 
-This repository is a public product overview. The application source and operational configuration are maintained privately. There is no downloadable bot, self-hosting package or executable dashboard here.
+**[Как получить доступ](FAQ.md#как-получить-доступ)** · [Пять обычных задач](#пять-обычных-задач) · [Каталог возможностей](#каталог-возможностей) · [FAQ](FAQ.md#русский)
 
-## What Allora brings together
+![Схема, не скриншот: Allora помогает собрать людей, рассмотреть заявки, разобрать жалобы и сверить баллы.](assets/overview.svg)
 
-| Area | Purpose |
-|---|---|
-| Community overview | Bring relevant activity and community tools into one dashboard. |
-| Members | Browse member information, profiles and activity records. |
-| Moderation | Manage warnings, review workoffs and follow moderation workflows. |
-| Applications and contracts | Configure submission forms and review processes. |
-| Activity and rewards | Track activity, points, milestones, quests and referrals. |
-| Community economy | Manage shop items, purchases, cases and inventory. |
-| Events | Organize event reports, participation and reward workflows. |
-| Scheduling | Configure timers, reminders and scheduled publications. |
-| Music | Search for music and control voice-channel playback through supported integrations. |
-| AI assistant | Help members find information and assist authorized operators with supported tools. |
-| Telegram integration | Connect supported Telegram updates to community workflows. |
-| Administration | Configure features, roles and integration settings. |
-| Multi-server service | Separate community settings and subscription access, with a platform-owner console. |
+## Пять обычных задач
 
-Availability depends on community configuration, permissions and external services. This overview describes the project scope, not a promise that every feature is enabled for every community.
+### Собрать людей
 
-## Dashboard experience
+Не нужно звать всех по одному. Когда пора объявить групп (сбор на мероприятие), штаб открывает запись или отправляет быстрый вызов в Discord. Кто откликнулся и кто действительно пришёл, проверяют отдельно.
 
-- Member and administrator views with access-aware navigation.
-- Light and dark themes, with layouts for desktop and mobile screens.
-- Forms, lists and status messages designed around common community tasks.
-- Ongoing work on accessibility, responsive layouts and reliable interactions.
+<details>
+<summary>Один пример: уведомление о нападении или обороне</summary>
 
-The banner is a schematic illustration, not a screenshot of a live community. It contains no real member data.
+Время и квадрат уже есть в Telegram. Если связка и права настроены и включено «Автоматически создавать плюсы и ветку», из подходящего уведомления в Discord может появиться карточка с временем из уведомления и квадратом. От неё открывается ветка. Участники отмечаются, а штаб видит список записавшихся.
 
-## Technology and architecture
+Штаб раскладывает записавшихся по мейну и запасу; в ручном наборе есть настройка основных и дополнительных мест и резерва. Автоматическая карточка не обещает два готовых списка. Allora не считывает капты напрямую из игры и не определяет результаты.
 
-The private implementation uses TypeScript, React, Fastify, Discord.js, PostgreSQL, Redis and Docker. The web interface, API, bot and background processing have separate responsibilities. Read the [architecture overview](ARCHITECTURE.md) for a high-level explanation.
+</details>
 
-## Project updates
+### Принять заявку
 
-This showcase receives curated public documents, aggregate service observations, and a deployment update marker. It does not mirror private commits, source files, internal plans, logs or credentials. See [updates](UPDATES.md).
+Вместо поиска ответов в личке кандидат заполняет анкету, а ответственный её рассматривает. **Ответы и решение видны в карточке.** Выдача Discord-роли остаётся отдельным действием.
 
-Development priorities include clearer dashboard navigation, improved mobile layouts, accessibility and dependable operations. An update marker is not a guarantee of uptime or successful connectivity to every external service.
+### Разобрать жалобу или варн
 
-## Questions and access
+Вместо разбора по разным чатам жалоба идёт на рассмотрение, а модератор открывает запись о варне Allora. **Видны причина, статус и решение.** Это не выдаёт и не снимает санкцию Majestic.
 
-For public questions, contact [the project owner](https://github.com/alexkuz2014). Do not submit tokens, personal records or private community data in public discussions. See the [FAQ](FAQ.md) for access and source-code questions.
+### Сверить баллы
 
-## Activity & observations
+Не нужно восстанавливать баланс по сообщениям. Участник открывает раздел баллов и **видит баланс и историю доступных начислений**. Это баллы сообщества, не игровая валюта.
 
-[Activity & observations](ACTIVITY.md)
+### Напомнить о деле
+
+Вместо ещё одного ручного пинга настройте напоминание или сигнал для нужной роли. **В расписании видно, когда и куда должно прийти уведомление.**
+
+## Каталог возможностей
+
+Раскройте нужный раздел. Инструменты доступны в зависимости от настроек семьи, прав и подключённых сервисов.
+
+<details>
+<summary>Собрать людей и напомнить</summary>
+
+- **Быстрый вызов.** Позовите в нужный канал Discord; в сообщении видно, что пора собираться.
+- **Сборы и мероприятия.** Откройте запись и, для ручного набора, настройте места и резерв; сверяйте явку отдельно.
+- **Приём из Telegram.** Настройте приём поддерживаемых уведомлений; в Discord может появиться карточка и ветка от неё.
+- **Уведомления.** Откройте свою ленту веб-дашборда, чтобы увидеть сообщения о доступных событиях и решениях.
+- **Таймеры и напоминания.** Поставьте напоминание; его не придётся держать в голове.
+- **Будильники сервера.** Запланируйте сигнал для нужной роли Discord.
+
+</details>
+
+<details>
+<summary>Принять людей и держать состав</summary>
+
+- **Заявки на вступление.** Соберите ответы в форме и оставьте решение по заявке в одном месте.
+- **Кнопки ролей.** Покажите доступные Discord-роли на панели, чтобы участники могли выбрать разрешённые.
+- **Досье участников.** Откройте профиль и доступную вам историю; переносимый профиль — только с согласия участника.
+- **Кадровые задачи.** Зафиксируйте поручение и напоминание, чтобы задача не потерялась в чате.
+- **Входы и выходы.** Включите карточки входа и выхода, чтобы увидеть изменения состава Discord-сервера.
+- **Дни рождения и стаж.** Храните семейные даты и стаж участников отдельно от расписания каптов.
+- **Рефералы.** Посмотрите, кто пригласил участника, и учтите награду, если она предусмотрена.
+
+</details>
+
+<details>
+<summary>Разобрать обращение и историю</summary>
+
+- **Выговоры и предупреждения.** Запишите причину и статус внутреннего варна Allora; на игровые наказания это не влияет.
+- **Отработка выговоров.** Примите отработку на проверку; модератор видит отдельную заявку и результат.
+- **Апелляции на выговоры.** Подайте апелляцию на внутренний выговор и отследите решение семьи.
+- **Жалобы участников.** Передайте жалобу на рассмотрение вместо обсуждения в общем чате.
+- **Тикеты.** Откройте отдельное обращение, чтобы обсуждение не потерялось в общей ленте.
+- **Логи сервера.** Посмотрите записи доступных событий Discord в настроенном журнале.
+- **Журнал действий.** Проверьте, кем и какое доступное действие выполнено в Allora.
+- **AFK и отсутствие.** Подайте запрос на отсутствие; семье видно его состояние и период.
+
+</details>
+
+<details>
+<summary>Учесть вклад и награды</summary>
+
+- **Активность и статистика.** Посмотрите доступную сводку по чату и голосу; это не подтверждение явки на капт.
+- **Баллы и награды.** Учитывайте баллы сообщества и смотрите историю начислений; это не игровая валюта.
+- **Голосовой бонус на МП.** Учитывайте бонус за голосовую активность, если это предусмотрено настройками мероприятия.
+- **Ежедневная награда.** Проверьте, доступна ли награда по правилам сообщества.
+- **Достижения.** Сверьте достигнутый этап по условиям сообщества.
+- **Квесты.** Отправьте выполненное задание на рассмотрение; решение остаётся связано с ним.
+- **Розыгрыши.** Настройте розыгрыш и посмотрите его результат в сообществе.
+
+</details>
+
+<details>
+<summary>Вести запасы и договорённости</summary>
+
+- **Магазин и инвентарь.** Проведите внутреннюю покупку и проверьте её статус или свой инвентарь.
+- **Игры и кейсы.** Откройте доступный кейс сообщества и проверьте полученный предмет в инвентаре.
+- **Склад и учёт.** Ведите записи о запасах и операциях сообщества; это не игровой склад.
+- **Контракты.** Настройте форму и рассмотрение контракта сообщества; это не игровой контракт Majestic.
+
+</details>
+
+<details>
+<summary>Согласовать и опубликовать</summary>
+
+- **Постинг.** Подготовьте анонс и запланируйте его публикацию вместо ручного копирования.
+- **Опросы.** Соберите ответы голосованием и посмотрите итоги без подсчёта по сообщениям.
+- **Сценарии.** Настройте повторяющееся действие по доступному условию вместо ручного повторения.
+- **Рабочие отчёты.** Сдайте отчёт в заданном процессе, чтобы его можно было найти отдельно от жалоб.
+- **Дневники.** Ведите записи по установленному порядку и используйте настроенные напоминания.
+
+</details>
+
+<details>
+<summary>Рабочее место в Discord и вебе</summary>
+
+- **Главная и кабинет.** Откройте доступные вам разделы и свои предстоящие события в веб-дашборде.
+- **Приватные голосовые.** Используйте настроенный вход в Discord для отдельной голосовой комнаты.
+- **Справочные команды.** Быстро найдите доступную справочную информацию прямо в Discord.
+- **ИИ-помощник.** Найдите информацию или получите подсказку, если ИИ включён; решение остаётся за человеком.
+- **Музыка.** Управляйте доступным воспроизведением в голосовых каналах Discord.
+
+</details>
+
+[Как получить доступ](FAQ.md#как-получить-доступ) · [Архитектура, EN](ARCHITECTURE.md) · [Обновления, EN](UPDATES.md) · [Активность и наблюдения, EN](ACTIVITY.md)
+
+Allora — самостоятельный инструмент сообщества, не официальный сервис Majestic RP. Здесь есть описание и схема продукта, но нет действующего дашборда, публичного демо или файла бота.
